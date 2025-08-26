@@ -5,6 +5,7 @@
 * run composer install in \<site root\> 
 * Create and download key for Firebase  
   - [Firebase Service Account Settings](https://console.cloud.google.com/iam-admin/serviceaccounts?authuser=0&project=fastaval-it&hl=en-GB&pli=1)
+    May need to use Chrome.
 * Create config.ini file in ./include/
 * Copy database from last year
 * [Set up socket for fastcgi](https://github.com/DreamSpawn/Infosys/wiki/Setting-up-socket-for-fastcgi) to use in ngninx config
